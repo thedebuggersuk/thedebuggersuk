@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://www.thedebuggers.uk">
-    <img src="./assets/logo.svg"
+    <img src="./assets/DEBUGGERS.svg"
          alt="The Debuggers LTD"
          width="220" />
   </a>
