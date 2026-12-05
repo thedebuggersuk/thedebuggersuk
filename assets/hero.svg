@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+<title id="title">The Debuggers LTD</title><desc id="desc">Premium navy and cyan software engineering banner</desc>
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0C192B"/><stop offset="1" stop-color="#173957"/></linearGradient><linearGradient id="cyan" x1="0" x2="1"><stop stop-color="#2AACD8"/><stop offset="1" stop-color="#7BDEF4"/></linearGradient></defs>
+<rect width="1200" height="380" rx="24" fill="url(#bg)"/>
+<g opacity=".13" fill="none" stroke="#7BDEF4"><path d="M780 0V380M860 0V380M940 0V380M1020 0V380M1100 0V380M0 80H1200M0 160H1200M0 240H1200M0 320H1200"/></g>
+<circle cx="1040" cy="180" r="145" fill="none" stroke="#2AACD8" stroke-width="2" opacity=".35"/><circle cx="1040" cy="180" r="100" fill="none" stroke="#2AACD8" stroke-width="2" opacity=".4"/>
+<path d="M1015 125L960 180L1015 235M1065 125L1120 180L1065 235M1054 109L1026 251" fill="none" stroke="url(#cyan)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="64" y="56" width="6" height="28" rx="3" fill="#2AACD8"/><text x="87" y="78" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing="4" fill="#8EDDF3">UK SOFTWARE ENGINEERING STUDIO</text>
+<text x="64" y="161" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="800" fill="#FFFFFF">THE DEBUGGERS</text>
+<text x="68" y="211" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="700" letter-spacing="10" fill="#58C9EC">LTD</text>
+<rect x="64" y="240" width="495" height="2" fill="#2AACD8" opacity=".6"/>
+<text x="64" y="284" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#E3EDF6">Engineering digital products that matter.</text>
+<text x="64" y="328" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#A9C1D2">MOBILE  /  WEB  /  SAAS  /  OPEN SOURCE</text>
+</svg>
