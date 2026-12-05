@@ -4,6 +4,13 @@
 
 <br />
 
+<p align="center">
+  <a href="https://www.thedebuggers.uk">
+    <img src="./assets/logo.svg"
+         alt="The Debuggers LTD"
+         width="220" />
+  </a>
+</p>
 [![Website](https://img.shields.io/badge/Explore_Our_Website-2AACD8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.thedebuggers.uk)
 [![GitHub](https://img.shields.io/badge/Our_GitHub-142B49?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thedebuggersuk)
 
